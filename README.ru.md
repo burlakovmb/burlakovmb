@@ -16,6 +16,9 @@
 <a href="https://www.alphaxiv.org/abs/2611.nowa-reward-learning-evolutionary-growth">
     <img src="https://img.shields.io/badge/alphaXiv-paper-b31b1b?style=flat-square" alt="статья на alphaXiv">
 </a>
+<a href="https://doi.org/10.83249/bkz4-dp19">
+    <img src="https://img.shields.io/badge/DOI-10.83249%2Fbkz4--dp19-blue?style=flat-square" alt="DOI 10.83249/bkz4-dp19">
+</a>
 <a href="https://x.com/mburlakov_web3">
     <img src="https://img.shields.io/badge/X-mburlakov__web3-black?style=flat-square&logo=x&logoColor=white" alt="X">
 </a>
@@ -46,7 +49,7 @@
 
 * ✍️ Статья на Хабре: [Сутки из жизни G3A1SF: как я учу агента без backprop — днём он живёт, ночью учится](https://habr.com/ru/articles/1095790/).
 
-* 📄 Статья: [NOWA: Neural Networks with Reward-Based Learning and Evolutionary Architecture Growth](https://www.alphaxiv.org/abs/2611.nowa-reward-learning-evolutionary-growth) (alphaXiv).
+* 📄 Статья: [NOWA: Neural Networks with Reward-Based Learning and Evolutionary Architecture Growth](https://www.alphaxiv.org/abs/2611.nowa-reward-learning-evolutionary-growth) (alphaXiv), DOI: [10.83249/bkz4-dp19](https://doi.org/10.83249/bkz4-dp19).
 
 <div align="center">
 
@@ -79,6 +82,7 @@
     <img src="https://img.shields.io/badge/license-PolyForm%20Strict%201.0.0-1f6feb?style=flat-square" alt="PolyForm Strict 1.0.0">
     <a href="https://habr.com/ru/articles/1095790/"><img src="https://img.shields.io/badge/Habr-статья-447BBA?style=flat-square" alt="Хабр"></a>
     <a href="https://www.alphaxiv.org/abs/2611.nowa-reward-learning-evolutionary-growth"><img src="https://img.shields.io/badge/alphaXiv-paper-b31b1b?style=flat-square" alt="статья на alphaXiv"></a>
+    <a href="https://doi.org/10.83249/bkz4-dp19"><img src="https://img.shields.io/badge/DOI-10.83249%2Fbkz4--dp19-blue?style=flat-square" alt="DOI 10.83249/bkz4-dp19"></a>
   </td>
 </tr>
 </table>
